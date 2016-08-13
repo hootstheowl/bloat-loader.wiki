@@ -10,7 +10,7 @@
 
 `import { foo, bar } from 'my-module'`
 
-Import a member with a more convenient alias:
+~~Import a member with a more convenient alias:~~ -- _Completed 8/13/2016_
 
 `import { reallyReallyLongModuleMemberName as shortName } from 'my-module'`
 
@@ -18,7 +18,7 @@ Import an entire module's contents:
 
 `import * as myModule from 'my-module'`
 
-Import multiple members of a module with aliases:
+~~Import multiple members of a module with aliases:~~ -- _Completed 8/13/2016_
 
 `import { reallyReallyLongModuleMemberName as shortName, anotherLongModuleName as short } from 'my-module'`
 

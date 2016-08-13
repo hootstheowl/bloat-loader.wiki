@@ -1,6 +1,6 @@
-# Import Syntax:
+## Import Syntax:
 
-## Importing Modules
+### Importing Modules
 
 Import a single member of a module:
 `import { myMember } from 'my-module';`
@@ -20,7 +20,7 @@ Import multiple members of a module with aliases:
 Import an entire module for side effects only, without importing any bindings.
 `import 'my-module';`
 
-##Importing Defaults
+###Importing Defaults
 
 Directly import the default:
 `import myDefault from 'my-module';`

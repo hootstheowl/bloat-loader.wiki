@@ -14,7 +14,7 @@
 
 `import { reallyReallyLongModuleMemberName as shortName } from 'my-module'`
 
-Import an entire module's contents:
+~~Import an entire module's contents:~~ -- **Completed 8/15/2016**
 
 `import * as myModule from 'my-module'`
 
